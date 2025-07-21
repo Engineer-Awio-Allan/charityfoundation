@@ -1,0 +1,58 @@
+<%= form_with(model: partnership_inquiry) do |form| %>
+  <% if partnership_inquiry.errors.any? %>
+    <div class="alert alert-danger">
+      <h2><%= pluralize(partnership_inquiry.errors.count, "error") %> prohibited this partnership_inquiry from being saved:</h2>
+
+      <ul>
+        <% partnership_inquiry.errors.each do |error| %>
+          <li><%= error.full_message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div class="card h-100 border-0 shadow">
+    <div class="card-body p-4">
+      <h4 class="text-center mb-4">Partnership Inquiry</h4>
+      
+      <div class="mb-3">
+        <%= form.label :organization_name, "Organization Name", class: "form-label" %>
+        <%= form.text_field :organization_name, class: "form-control", required: true %>
+      </div>
+
+      <div class="mb-3">
+        <%= form.label :contact_name, "Your Name", class: "form-label" %>
+        <%= form.text_field :contact_name, class: "form-control", required: true %>
+      </div>
+
+      <div class="mb-3">
+        <%= form.label :contact_email, "Email", class: "form-label" %>
+        <%= form.email_field :contact_email, class: "form-control", required: true %>
+      </div>
+
+      <div class="mb-3">
+        <%= form.label :interest, "Partnership Interest", class: "form-label" %>
+        <%= form.select :interest, 
+            options_for_select([
+              ["Select an option", ""],
+              ["Financial Sponsorship", "Financial Sponsorship"],
+              ["In-Kind Donation", "In-Kind Donation"],
+              ["Employee Volunteering", "Employee Volunteering"],
+              ["Skills-Based Partnership", "Skills-Based"],
+              ["Other", "Other"]
+            ]), 
+            {}, 
+            { class: "form-select", required: true } %>
+      </div>
+
+      <div class="mb-3">
+        <%= form.label :message, "Tell Us About Your Organization", class: "form-label" %>
+        <%= form.text_area :message, class: "form-control", rows: 4, required: true %>
+      </div>
+
+      <div class="text-center">
+        <%= form.submit "Submit Inquiry", class: "btn btn-primary btn-lg px-4" %>
+      </div>
+    </div>
+  </div>
+<% end %>

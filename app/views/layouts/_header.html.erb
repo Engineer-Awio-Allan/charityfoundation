@@ -1,0 +1,82 @@
+<header class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+  <div class="container">
+    <%= link_to root_path, class: "navbar-brand" do %>
+      <%= image_tag "aa.jpg", alt: "Your Organization Logo", height: "50" %>
+      <span class="ms-2 fw-bold text-primary">Don Zayeed Foundation</span>
+    <% end %>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0 fs-5 fw-bold">
+        <li class="nav-item">
+          <%= link_to "Home", root_path, class: "nav-link #{'active fw-bold' if current_page?(root_path)}" %>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle <%= 'active fw-bold' if current_page?(page_about_path) || current_page?(page_services_path) %>" href="#" id="aboutDropdown" role="button" data-bs-toggle="dropdown">
+            About
+          </a>
+          <ul class="dropdown-menu">
+            <li><%= link_to "Our Story", page_about_path, class: "dropdown-item" %></li>
+            <li><%= link_to "Our Services", page_services_path, class: "dropdown-item" %></li>
+          </ul>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle <%= 'active fw-bold' if current_page?(page_children_path) || current_page?(page_women_path) %>" href="#" id="causesDropdown" role="button" data-bs-toggle="dropdown">
+            Causes
+          </a>
+          <ul class="dropdown-menu">
+            <li><%= link_to "Children", page_children_path, class: "dropdown-item" %></li>
+            <li><%= link_to "Women", page_women_path, class: "dropdown-item" %></li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <%= link_to "Blog", page_blogs_path, class: "nav-link #{'active fw-bold' if current_page?(page_blogs_path)}" %>
+        </li>
+        <li class="nav-item">
+          <%= link_to "Partners", page_parteners_path, class: "nav-link #{'active fw-bold' if current_page?(page_parteners_path)}" %>
+        </li>
+        <li class="nav-item">
+          <%= link_to "Contact", page_contact_path, class: "nav-link #{'active fw-bold' if current_page?(page_contact_path)}" %>
+        </li>
+      </ul>
+
+      <div class="d-flex gap-2">
+        <%= link_to "Donate", page_donate_path, class: "btn btn-danger rounded-pill px-4" %>
+        <%= link_to "Get Involved", page_getinvolve_path, class: "btn btn-outline-primary rounded-pill px-4" %>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Add this JavaScript right before the closing </body> or in a .js file -->
+<script>
+  // Collapse navbar on link click (for mobile)
+  document.addEventListener('DOMContentLoaded', () => {
+    const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+    const navbarCollapse = document.querySelector('.navbar-collapse');
+
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        if (navbarCollapse.classList.contains('show')) {
+          new bootstrap.Collapse(navbarCollapse).toggle();
+        }
+      });
+    });
+
+    // Optional: Add shadow on scroll
+    const navbar = document.querySelector('header.navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 10) {
+        navbar.classList.add('shadow');
+      } else {
+        navbar.classList.remove('shadow');
+      }
+    });
+  });
+</script>

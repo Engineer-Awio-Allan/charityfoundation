@@ -1,0 +1,47 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Partnership inquiries" %>
+
+<% if notice %>
+  <div class="alert alert-success alert-dismissible fade show" role="alert">
+    <%= notice %>
+    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+  </div>
+<% end %>
+
+<h1>Partnership inquiries</h1>
+
+<table class="table table-bordered table-hover table-striped">
+  <thead class="table-light">
+    <tr>
+      <th>Organization Name</th>
+      <th>Contact Name</th>
+      <th>Contact Email</th>
+      <th>Interest</th>
+      <th>Message</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <% @partnership_inquiries.each do |partnership_inquiry| %>
+      <tr id="<%= dom_id partnership_inquiry %>">
+        <td><%= partnership_inquiry.organization_name %></td>
+        <td><%= partnership_inquiry.contact_name %></td>
+        <td><%= mail_to partnership_inquiry.contact_email %></td>
+        <td><%= partnership_inquiry.interest %></td>
+        <td><%= truncate(partnership_inquiry.message, length: 50) %></td>
+        <td class="d-flex gap-2">
+  <%= link_to "View", partnership_inquiry, class: "btn btn-sm btn-outline-primary" %>
+  <%= link_to "PDF", download_partnership_inquiry_path(partnership_inquiry, format: :pdf), class: "btn btn-sm btn-outline-success" %>
+  <%= link_to "CSV", download_partnership_inquiry_path(partnership_inquiry, format: :csv), class: "btn btn-sm btn-outline-info" %>
+  <%= link_to "Delete", partnership_inquiry, 
+              method: :delete, 
+              data: { confirm: "Are you sure?" }, 
+              class: "btn btn-sm btn-outline-danger" %>
+</td>
+      </tr>
+    <% end %>
+  </tbody>
+</table>
+
+<%= link_to "New partnership inquiry", new_partnership_inquiry_path, class: "btn btn-primary" %>

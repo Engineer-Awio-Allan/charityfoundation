@@ -1,0 +1,202 @@
+
+
+  <!-- ======= Page Hero ======= -->
+  <section class="page-hero-section d-flex align-items-center" style="background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('<%= asset_path("aa.jpg") %>') no-repeat center center; background-size: cover;">
+    <div class="container text-center text-white">
+      <h1 class="display-4 fw-bold">Supporting Homeless Children</h1>
+      <p class="lead">Providing safety, education, and hope for vulnerable children</p>
+    </div>
+  </section>
+
+  <!-- ======= Programs Overview ======= -->
+  <section class="programs-section py-5">
+    <div class="container">
+      <h2 class="section-title text-center">Our Child Welfare Programs</h2>
+      <div class="row g-4">
+        <%# Program 1 %>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <!--children-shelter.jpg-->
+            <%= image_tag "aa.jpg", class: "card-img-top", alt: "Shelter Program" %>
+            <div class="card-body">
+              <div class="icon-box bg-primary bg-opacity-10 text-primary rounded-circle p-3 mb-3">
+                <i class="fas fa-home fa-2x"></i>
+              </div>
+              <h4>Safe Shelter Program</h4>
+              <ul>
+                <li>Nutritious meals</li>
+                <li>Trauma counseling</li>
+                <li>Age-appropriate housing</li>
+                <li>Reunification services</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <%# Program 2 %>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <!--educate children image-->
+            <%= image_tag "aa.jpg", class: "card-img-top", alt: "Education Program" %>
+            <div class="card-body">
+              <div class="icon-box bg-primary bg-opacity-10 text-primary rounded-circle p-3 mb-3">
+                <i class="fas fa-book-open fa-2x"></i>
+              </div>
+              <h4>Education Initiative</h4>
+              <ul>
+                <li>School fee coverage</li>
+                <li>Uniforms & supplies</li>
+                <li>After-school tutoring</li>
+                <li>Vocational training (teens)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <%# Program 3 %>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <!--children health-->
+            <%= image_tag "aa.jpg", class: "card-img-top", alt: "Health Program" %>
+            <div class="card-body">
+              <div class="icon-box bg-primary bg-opacity-10 text-primary rounded-circle p-3 mb-3">
+                <i class="fas fa-heartbeat fa-2x"></i>
+              </div>
+              <h4>Healthcare Access</h4>
+              <ul>
+                <li>Regular check-ups</li>
+                <li>Immunizations</li>
+                <li>HIV/AIDS treatment</li>
+                <li>Mental health support</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Impact Stats ======= -->
+  <section class="impact-section py-5 bg-primary text-white">
+    <div class="container text-center">
+      <div class="row">
+        <div class="col-md-3 col-6 mb-4">
+          <h3 class="display-4 fw-bold">500+</h3>
+          <p>Children Sheltered</p>
+        </div>
+        <div class="col-md-3 col-6 mb-4">
+          <h3 class="display-4 fw-bold">92%</h3>
+          <p>School Attendance Rate</p>
+        </div>
+        <div class="col-md-3 col-6 mb-4">
+          <h3 class="display-4 fw-bold">1,200+</h3>
+          <p>Medical Checkups</p>
+        </div>
+        <div class="col-md-3 col-6 mb-4">
+          <h3 class="display-4 fw-bold">120</h3>
+          <p>Families Reunited</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Success Stories ======= -->
+  <section class="stories-section py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title text-center">Transformed Lives</h2>
+      <div class="row g-4">
+        <%# Story 1 %>
+        <div class="col-lg-4 col-md-6">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-img-top position-relative">
+              <%= image_tag "aa.jpg", class: "img-fluid w-100", alt: "Success Story", style: "height: 250px; object-fit: cover;" %>
+              <div class="badge bg-success position-absolute top-0 start-0 m-3">Education</div>
+            </div>
+            <div class="card-body">
+              <h5>Brian's Journey to University</h5>
+              <p>"Found sleeping in a market at age 9, now studying medicine at Makerere University."</p>
+              <%#= link_to "Read Full Story", success_stories_path, class: "btn btn-sm btn-outline-primary" %>
+            </div>
+          </div>
+        </div>
+
+        <%# Story 2 %>
+        <div class="col-lg-4 col-md-6">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-img-top position-relative">
+              <%= image_tag "aa.jpg", class: "img-fluid w-100", alt: "Success Story", style: "height: 250px; object-fit: cover;" %>
+              <div class="badge bg-info position-absolute top-0 start-0 m-3">Reunification</div>
+            </div>
+            <div class="card-body">
+              <h5>Grace's Family Reunion</h5>
+              <p>"After 3 years separated by war, our social workers reunited Grace with her mother."</p>
+              <%#= link_to "Read Full Story", success_stories_path, class: "btn btn-sm btn-outline-primary" %>
+            </div>
+          </div>
+        </div>
+
+        <%# Story 3 %>
+        <div class="col-lg-4 col-md-6">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-img-top position-relative">
+              <%= image_tag "aa.jpg", class: "img-fluid w-100", alt: "Success Story", style: "height: 250px; object-fit: cover;" %>
+              <div class="badge bg-warning position-absolute top-0 start-0 m-3">Vocational</div>
+            </div>
+            <div class="card-body">
+              <h5>David's Tailoring Business</h5>
+              <p>"Former street child now employs 2 others in his Kampala tailoring shop."</p>
+              <%#= link_to "Read Full Story", success_stories_path, class: "btn btn-sm btn-outline-primary" %>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Registration Section ======= -->
+  <section class="register-section py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-4 mb-lg-0">
+          <h2 class="mb-4">Need Help for a Child?</h2>
+          <div class="eligibility-box bg-light p-4 rounded">
+            <h5><i class="fas fa-check-circle text-primary me-2"></i> Eligibility Criteria</h5>
+            <ul class="mb-4">
+              <li>Children aged 5-17 living on streets/in unsafe conditions</li>
+              <li>No stable family support system</li>
+              <li>Willingness to participate in rehabilitation</li>
+            </ul>
+            <div class="contact-box p-3 bg-primary text-white rounded">
+              <h5><i class="fas fa-phone-alt me-2"></i> Emergency Contact</h5>
+              <p class="mb-0">Call/WhatsApp: <a href="https://wa.me/256775069370" class="text-white">+256 775 069370</a></p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="card border-0 shadow">
+            <div class="card-body p-4">
+              <h4 class="text-center mb-4">Registration Form</h4>
+              <iframe src="https://docs.google.com/forms/d/e/YOUR_CHILD_FORM_ID/viewform?embedded=true" width="100%" height="600" frameborder="0" marginheight="0" marginwidth="0">Loading...</iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Call to Action ======= -->
+  <section class="cta-section py-5 bg-dark text-white">
+    <div class="container text-center">
+      <h2 class="mb-4">You Can Change a Child's Life Today</h2>
+      <div class="d-flex justify-content-center flex-wrap">
+        <%= link_to "Sponsor a Child", page_donate_path, class: "btn btn-primary btn-lg mx-2 mb-2" %>
+        <%= link_to "Volunteer", page_getinvolve_path, class: "btn btn-outline-light btn-lg mx-2 mb-2" %>
+        <%= link_to "Partner With Us", page_contact_path, class: "btn btn-outline-light btn-lg mx-2 mb-2" %>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Footer ======= -->
+  <%#= render 'layouts/footer' %>
+
+  

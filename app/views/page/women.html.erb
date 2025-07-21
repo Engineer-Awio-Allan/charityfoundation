@@ -1,0 +1,179 @@
+
+  <!-- ======= Page Hero ======= -->
+  <section class="page-hero-section d-flex align-items-center" style="background: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)), url(<%= asset_path('aa.jpg') %>) no-repeat center center; background-size: cover;">
+    <div class="container text-center text-white">
+      <h1 class="display-4 fw-bold">Women Empowerment</h1>
+      <p class="lead">Building futures through skills, opportunities, and community</p>
+    </div>
+  </section>
+
+  <!-- ======= Programs Overview ======= -->
+  <section class="programs-section py-5">
+    <div class="container">
+      <h2 class="section-title text-center">Our Programs</h2>
+      <div class="row g-4">
+        <!-- Program 1 -->
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body text-center p-4">
+              <div class="icon-box bg-primary bg-opacity-10 text-primary rounded-circle p-3 mb-3 mx-auto">
+                <i class="fas fa-laptop-code fa-2x"></i>
+              </div>
+              <h4>Digital Skills Training</h4>
+              <p>6-month courses in web development, digital marketing, and IT fundamentals.</p>
+              <ul class="text-start ps-4">
+                <li>Certified trainers</li>
+                <li>Job placement support</li>
+                <li>Equipment provided</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Program 2 -->
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body text-center p-4">
+              <div class="icon-box bg-primary bg-opacity-10 text-primary rounded-circle p-3 mb-3 mx-auto">
+                <i class="fas fa-hand-holding-usd fa-2x"></i>
+              </div>
+              <h4>Microloan Program</h4>
+              <p>Interest-free loans up to $500 to start or grow businesses.</p>
+              <ul class="text-start ps-4">
+                <li>Financial literacy training</li>
+                <li>Mentorship pairing</li>
+                <li>Flexible repayment</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Program 3 -->
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body text-center p-4">
+              <div class="icon-box bg-primary bg-opacity-10 text-primary rounded-circle p-3 mb-3 mx-auto">
+                <i class="fas fa-people-arrows fa-2x"></i>
+              </div>
+              <h4>Mentorship Network</h4>
+              <p>Connecting women with industry leaders for guidance.</p>
+              <ul class="text-start ps-4">
+                <li>Monthly workshops</li>
+                <li>1-on-1 sessions</li>
+                <li>Alumni network</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Success Stories ======= -->
+  <section class="stories-section py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title text-center">Transforming Lives</h2>
+      <div class="row g-4">
+        <!-- Story 1 -->
+        <div class="col-lg-6">
+          <div class="card h-100 border-0">
+            <div class="row g-0">
+              <div class="col-md-5">
+                <%= image_tag 'aa.jpg', class: 'img-fluid h-100 rounded-start', alt: 'Success Story', style: 'object-fit: cover;' %>
+              </div>
+              <div class="col-md-7">
+                <div class="card-body">
+                  <h5>From Market Vendor to Tech Entrepreneur</h5>
+                  <p><small class="text-muted">Kampala, Uganda</small></p>
+                  <p>"The digital skills program helped me launch an e-commerce store. I now earn 3x more than before."</p>
+                  <p class="mb-0"><strong>- Nakato Brenda, 2022 Graduate</strong></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Story 2 -->
+        <div class="col-lg-6">
+          <div class="card h-100 border-0">
+            <div class="row g-0">
+              <div class="col-md-5">
+                <%= image_tag 'aa.jpg', class: 'img-fluid h-100 rounded-start', alt: 'Success Story', style: 'object-fit: cover;' %>
+              </div>
+              <div class="col-md-7">
+                <div class="card-body">
+                  <h5>Microloan Builds Farming Cooperative</h5>
+                  <p><small class="text-muted">Eastern Uganda</small></p>
+                  <p>"Our group of 15 women used the loan to buy irrigation equipment. We now supply 3 local schools."</p>
+                  <p class="mb-0"><strong>- Nalwoga Group, 2023</strong></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-4">
+        <%#= link_to 'View More Stories <i class="fas fa-arrow-right ms-2"></i>'.html_safe, stories_path, class: 'btn btn-outline-primary' %>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Application Section ======= -->
+  <section class="apply-section py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-4 mb-lg-0">
+          <h2 class="mb-4">Ready to Transform Your Future?</h2>
+          <div class="program-highlights">
+            <% [["Who Can Apply", "Women aged 18-45 in Uganda/South Africa with basic education"], 
+                 ["Program Duration", "3-12 months depending on selected track"], 
+                 ["What We Provide", "Training materials, mentorship, and post-program support"]].each do |title, text| %>
+              <div class="d-flex mb-3">
+                <div class="me-3 text-primary">
+                  <i class="fas fa-check-circle fa-2x"></i>
+                </div>
+                <div>
+                  <h5 class="mb-1"><%= title %></h5>
+                  <p class="mb-0"><%= text %></p>
+                </div>
+              </div>
+            <% end %>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="card border-0 shadow">
+            <div class="card-body p-4">
+              <h4 class="text-center mb-4">Apply Now</h4>
+              <iframe src="https://docs.google.com/forms/d/e/YOUR_FORM_ID/viewform?embedded=true" width="100%" height="600" frameborder="0" marginheight="0" marginwidth="0">Loading...</iframe>
+              <div class="text-center mt-3">
+                <small>Or contact us via <a href="https://wa.me/256775069370">WhatsApp <i class="fab fa-whatsapp"></i></a></small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Call to Action ======= -->
+  <section class="cta-section py-5 bg-primary text-white">
+    <div class="container text-center">
+      <h2 class="mb-4">Support Women's Empowerment</h2>
+      <p class="lead mb-5">Your donation provides training, resources, and opportunities</p>
+      <div class="d-flex justify-content-center flex-wrap">
+        <%= link_to 'Donate Now', page_donate_path, class: 'btn btn-light btn-lg mx-2 mb-2' %>
+        <%= link_to 'Volunteer', page_getinvolve_path, class: 'btn btn-outline-light btn-lg mx-2 mb-2' %>
+        <%= link_to 'Partner With Us', page_contact_path, class: 'btn btn-outline-light btn-lg mx-2 mb-2' %>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Footer ======= -->
+  <footer class="footer bg-dark text-white py-5">
+    <div class="container">
+      <%#= render 'shared/footer' %>
+    </div>
+  </footer>
+
+  

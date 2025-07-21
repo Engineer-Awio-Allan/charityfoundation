@@ -1,0 +1,130 @@
+<footer class="footer bg-dark text-white pt-5 pb-4">
+  <div class="container">
+    <div class="row g-4">
+      <!-- About Column -->
+      <div class="col-lg-4 col-md-6 mb-4">
+        <div class="footer-about">
+          <%= link_to root_path, class: "d-flex align-items-center mb-3 text-decoration-none" do %>
+            <%= image_tag "aa.jpg", alt: "Don Zayeed Foundation Logo", class: "footer-logo me-2", height: "40" %>
+            <span class="h5 text-white mb-0">Don Zayeed Foundation</span>
+          <% end %>
+          <p class="mb-3">Empowering women and homeless children through innovation and charity.</p>
+          <div class="social-icons">
+            <a href="#" class="btn btn-sm btn-outline-light rounded-circle me-2" aria-label="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="#" class="btn btn-sm btn-outline-light rounded-circle me-2" aria-label="Twitter">
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a href="#" class="btn btn-sm btn-outline-light rounded-circle me-2" aria-label="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://wa.me/256775069370" class="btn btn-sm btn-outline-light rounded-circle" aria-label="WhatsApp">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Links Column -->
+      <div class="col-lg-2 col-md-6 mb-4">
+        <h5 class="text-uppercase mb-4">Our Work</h5>
+        <ul class="list-unstyled">
+          <li class="mb-2"><%= link_to "Women Empowerment", page_women_path, class: "text-white text-decoration-none hover-primary" %></li>
+          <li class="mb-2"><%= link_to "Child Welfare", page_children_path, class: "text-white text-decoration-none hover-primary" %></li>
+          <li class="mb-2"><%= link_to "Education Programs", "#", class: "text-white text-decoration-none hover-primary" %></li>
+          <li class="mb-2"><%= link_to "Community Outreach", "#", class: "text-white text-decoration-none hover-primary" %></li>
+        </ul>
+      </div>
+
+      <!-- Quick Links Column -->
+      <div class="col-lg-2 col-md-6 mb-4">
+        <h5 class="text-uppercase mb-4">Get Involved</h5>
+        <ul class="list-unstyled">
+          <li class="mb-2"><%= link_to "Donate", page_donate_path, class: "text-white text-decoration-none hover-primary" %></li>
+          <li class="mb-2"><%= link_to "Volunteer", "#", class: "text-white text-decoration-none hover-primary" %></li>
+          <li class="mb-2"><%= link_to "Partner With Us", page_parteners_path, class: "text-white text-decoration-none hover-primary" %></li>
+          <li class="mb-2"><%= link_to "Careers", "#", class: "text-white text-decoration-none hover-primary" %></li>
+        </ul>
+      </div>
+
+      <!-- Contact Column -->
+      <div class="col-lg-4 col-md-6 mb-4">
+        <h5 class="text-uppercase mb-4">Contact Us</h5>
+        <ul class="list-unstyled contact-info">
+          <li class="mb-3 d-flex">
+            <i class="fas fa-envelope mt-1 me-3 text-primary"></i>
+            <div>
+              <h6 class="mb-0 text-uppercase small text-muted">Email</h6>
+              <%= mail_to "DonZayeed@monocrone.com", "DonZayeed@monocrone.com", class: "text-white text-decoration-none" %>
+            </div>
+          </li>
+          <li class="mb-3 d-flex">
+            <i class="fas fa-phone mt-1 me-3 text-primary"></i>
+            <div>
+              <h6 class="mb-0 text-uppercase small text-muted">Phone</h6>
+              <%= link_to "+256 775 069370", "tel:+256775069370", class: "text-white text-decoration-none" %>
+            </div>
+          </li>
+          <li class="mb-3 d-flex">
+            <i class="fas fa-map-marker-alt mt-1 me-3 text-primary"></i>
+            <div>
+              <h6 class="mb-0 text-uppercase small text-muted">Locations</h6>
+              <span>Kampala, Uganda</span><br>
+              <span>Cape Town, South Africa</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <hr class="my-4 bg-opacity-10">
+
+    <div class="row align-items-center">
+      <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+        <p class="mb-0 small">© 2025 Don Zayeed Foundation. All rights reserved.</p>
+      </div>
+      <div class="col-md-6 text-center text-md-end">
+        <ul class="list-inline mb-0">
+          <li class="list-inline-item"><%= link_to "Privacy Policy", "#", class: "text-white text-decoration-none small" %></li>
+          <li class="list-inline-item"><span class="text-muted">•</span></li>
+          <li class="list-inline-item"><%= link_to "Terms of Service", "#", class: "text-white text-decoration-none small" %></li>
+          <li class="list-inline-item"><span class="text-muted">•</span></li>
+          <li class="list-inline-item"><%= link_to "Sitemap", "#", class: "text-white text-decoration-none small" %></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  }
+  .footer-logo {
+    transition: transform 0.3s ease;
+  }
+  .footer-logo:hover {
+    transform: scale(1.05);
+  }
+  .hover-primary:hover {
+    color: #0d6efd !important;
+  }
+  .social-icons .btn {
+    width: 36px;
+    height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+  }
+  .social-icons .btn:hover {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+    transform: translateY(-3px);
+  }
+  .contact-info i {
+    width: 24px;
+    text-align: center;
+  }
+</style>

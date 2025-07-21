@@ -1,0 +1,16 @@
+wb = xlsx_package.workbook
+wb.add_worksheet(name: "Partnership Inquiries") do |sheet|
+  sheet.add_row ["ID", "Organization", "Contact", "Email", "Interest", "Message", "Created At"]
+
+  @partnership_inquiries.each do |inquiry|
+    sheet.add_row [
+      inquiry.id,
+      inquiry.organization_name,
+      inquiry.contact_name,
+      inquiry.contact_email,
+      inquiry.interest,
+      inquiry.message,
+      inquiry.created_at
+    ]
+  end
+end

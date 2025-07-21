@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @partnership_inquiry %>
+
+<div>
+  <%= link_to "Edit this partnership inquiry", edit_partnership_inquiry_path(@partnership_inquiry) %> |
+  <%= link_to "Back to partnership inquiries", partnership_inquiries_path %>
+
+  <%= button_to "Destroy this partnership inquiry", @partnership_inquiry, method: :delete %>
+</div>

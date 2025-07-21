@@ -1,0 +1,236 @@
+
+
+  
+  <!-- ======= Hero Section ======= -->
+  <section class="page-hero-section d-flex align-items-center" style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('<%= asset_path("aa.jpg") %>') no-repeat center center; background-size: cover;">
+    <div class="container text-center text-white">
+      <h1 class="display-4 fw-bold">Our Services</h1>
+      <p class="lead">Comprehensive programs transforming lives across Uganda and South Africa</p>
+    </div>
+  </section>
+
+  <!-- ======= Service Categories ======= -->
+  <section class="categories-section py-5">
+    <div class="container">
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-6 col-lg-3">
+          <%= link_to 'women_empowerment_path', class: 'category-card text-decoration-none' do %>
+            <div class="card h-100 border-0 shadow-sm text-center">
+              <div class="card-body p-4">
+                <div class="icon-box bg-primary bg-opacity-10 text-primary rounded-circle p-3 mb-3 mx-auto">
+                  <i class="fas fa-female fa-2x"></i>
+                </div>
+                <h4>Women Empowerment</h4>
+                <p class="mb-0">Skills training, microloans, and mentorship programs</p>
+              </div>
+            </div>
+          <% end %>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <%= link_to 'homeless_children_path', class: 'category-card text-decoration-none' do %>
+            <div class="card h-100 border-0 shadow-sm text-center">
+              <div class="card-body p-4">
+                <div class="icon-box bg-primary bg-opacity-10 text-primary rounded-circle p-3 mb-3 mx-auto">
+                  <i class="fas fa-child fa-2x"></i>
+                </div>
+                <h4>Child Welfare</h4>
+                <p class="mb-0">Shelter, education, and healthcare services</p>
+              </div>
+            </div>
+          <% end %>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <%= link_to 'education_programs_path', class: 'category-card text-decoration-none' do %>
+            <div class="card h-100 border-0 shadow-sm text-center">
+              <div class="card-body p-4">
+                <div class="icon-box bg-primary bg-opacity-10 text-primary rounded-circle p-3 mb-3 mx-auto">
+                  <i class="fas fa-graduation-cap fa-2x"></i>
+                </div>
+                <h4>Education</h4>
+                <p class="mb-0">Scholarships and vocational training</p>
+              </div>
+            </div>
+          <% end %>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <%= link_to 'health_programs_path', class: 'category-card text-decoration-none' do %>
+            <div class="card h-100 border-0 shadow-sm text-center">
+              <div class="card-body p-4">
+                <div class="icon-box bg-primary bg-opacity-10 text-primary rounded-circle p-3 mb-3 mx-auto">
+                  <i class="fas fa-heartbeat fa-2x"></i>
+                </div>
+                <h4>Healthcare</h4>
+                <p class="mb-0">Medical clinics and nutrition programs</p>
+              </div>
+            </div>
+          <% end %>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Women's Programs ======= -->
+  <section class="program-section py-5 bg-light">
+    <div class="container">
+      <div class="section-header mb-5">
+        <h2 class="section-title">Women Empowerment Programs</h2>
+        <%= link_to 'View All Programs', page_women_path, class: 'btn btn-outline-primary float-md-end' %>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body p-4">
+              <div class="d-flex">
+                <div class="me-4 text-primary">
+                  <i class="fas fa-laptop fa-3x"></i>
+                </div>
+                <div>
+                  <h4>Digital Skills Training</h4>
+                  <ul>
+                    <li>6-month certified courses</li>
+                    <li>Web development & digital marketing</li>
+                    <li>Job placement assistance</li>
+                  </ul>
+                  <%= link_to 'Apply Now', '#', class: 'btn btn-sm btn-primary' %>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body p-4">
+              <div class="d-flex">
+                <div class="me-4 text-primary">
+                  <i class="fas fa-hand-holding-usd fa-3x"></i>
+                </div>
+                <div>
+                  <h4>Microloan Program</h4>
+                  <ul>
+                    <li>Loans up to $500</li>
+                    <li>Interest-free financing</li>
+                    <li>Business mentorship included</li>
+                  </ul>
+                  <%= link_to 'Learn More', '#', class: 'btn btn-sm btn-primary' %>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Child Welfare Programs ======= -->
+  <section class="program-section py-5">
+    <div class="container">
+      <div class="section-header mb-5">
+        <h2 class="section-title">Child Welfare Programs</h2>
+        <%#= link_to 'View All Programs', homeless_children_path, class: 'btn btn-outline-primary float-md-end' %>
+      </div>
+
+      <div class="row g-4">
+        <%# Shelter Program %>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <%= image_tag 'aa.jpg', class: 'card-img-top', alt: 'Shelter Program' %>
+            <div class="card-body">
+              <h4>Residential Shelters</h4>
+              <ul>
+                <li>Safe 24/7 housing</li>
+                <li>Nutritious meals</li>
+                <li>Counseling services</li>
+              </ul>
+            </div>
+            <div class="card-footer bg-transparent border-0">
+              <%= link_to 'Refer a Child', '#', class: 'btn btn-sm btn-outline-primary' %>
+            </div>
+          </div>
+        </div>
+
+        <%# Education Support %>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <%= image_tag 'aa.jpg', class: 'card-img-top', alt: 'Education Program' %>
+            <div class="card-body">
+              <h4>Education Support</h4>
+              <ul>
+                <li>School fee coverage</li>
+                <li>Uniforms & supplies</li>
+                <li>After-school tutoring</li>
+              </ul>
+            </div>
+            <div class="card-footer bg-transparent border-0">
+              <%= link_to 'Sponsor a Child', '#', class: 'btn btn-sm btn-outline-primary' %>
+            </div>
+          </div>
+        </div>
+
+        <%# Healthcare %>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <%= image_tag 'aa.jpg', class: 'card-img-top', alt: 'Health Program' %>
+            <div class="card-body">
+              <h4>Healthcare Access</h4>
+              <ul>
+                <li>Regular medical checkups</li>
+                <li>Immunization programs</li>
+                <li>Mental health support</li>
+              </ul>
+            </div>
+            <div class="card-footer bg-transparent border-0">
+              <%= link_to 'Support Health Initiatives', '#', class: 'btn btn-sm btn-outline-primary' %>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Quick Links ======= -->
+  <section class="quicklinks-section py-5 bg-primary text-white">
+    <div class="container">
+      <h2 class="text-center mb-5">Quick Access</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 bg-primary border-0">
+            <div class="card-body text-center">
+              <i class="fas fa-file-alt fa-3x mb-3"></i>
+              <h4>Program Applications</h4>
+              <p>Apply for our services or refer someone in need</p>
+              <%= link_to 'View Forms', '#', class: 'btn btn-light' %>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 bg-primary border-0">
+            <div class="card-body text-center">
+              <i class="fas fa-calendar-alt fa-3x mb-3"></i>
+              <h4>Upcoming Events</h4>
+              <p>Workshops, trainings, and community outreaches</p>
+              <%= link_to 'View Calendar', '#', class: 'btn btn-light' %>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 bg-primary border-0">
+            <div class="card-body text-center">
+              <i class="fas fa-question-circle fa-3x mb-3"></i>
+              <h4>FAQs</h4>
+              <p>Get answers to common questions about our services</p>
+              <%= link_to 'Read FAQs', '#', class: 'btn btn-light' %>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Footer ======= -->
+  <%#= render 'layouts/footer' %>
+

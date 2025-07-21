@@ -1,0 +1,136 @@
+
+ 
+  <!-- ======= Hero Section ======= -->
+  <section class="page-hero-section d-flex align-items-center" style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('<%= asset_path('aa.jpg') %>') no-repeat center center; background-size: cover;">
+    <div class="container text-center text-white">
+      <h1 class="display-4 fw-bold">Partners & Sponsors</h1>
+      <p class="lead">Collaborating for greater impact</p>
+    </div>
+  </section>
+
+  <!-- ======= Partners Section ======= -->
+  <section class="partners-section py-5">
+    <div class="container">
+      <h2 class="section-title text-center">Our Valued Partners</h2>
+      <p class="text-center mb-5">These organizations help amplify our impact through strategic collaborations</p>
+
+      <div class="row justify-content-center g-4">
+        <% ["partner1.png", "partner2.png", "partner3.png", "partner4.png"].each_with_index do |logo, i| %>
+          <% names = ["TechForGood Africa", "Uganda Women's Bank", "Hope Medical", "SA Education Dept"] %>
+          <% descriptions = ["Digital skills training partner since 2019", "Microfinance solutions provider", "Healthcare services for children", "Government education partnership"] %>
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="partner-card text-center p-3">
+              <%#= image_tag logo, class: "img-fluid mb-3", style: "height: 80px; object-fit: contain;", alt: "#{names[i]} Logo" %>
+              <h5><%= names[i] %></h5>
+              <p class="small"><%= descriptions[i] %></p>
+            </div>
+          </div>
+        <% end %>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Impact Section ======= -->
+  <section class="impact-section py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title text-center">The Power of Partnership</h2>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body p-4">
+              <div class="d-flex align-items-start">
+                <div class="icon-box bg-primary bg-opacity-10 text-primary rounded-circle p-3 me-4">
+                  <i class="fas fa-handshake fa-2x"></i>
+                </div>
+                <div>
+                  <h4>Strategic Alliances</h4>
+                  <p>Our partners provide expertise, resources, and networks that help us scale our programs effectively.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body p-4">
+              <div class="d-flex align-items-start">
+                <div class="icon-box bg-primary bg-opacity-10 text-primary rounded-circle p-3 me-4">
+                  <i class="fas fa-chart-line fa-2x"></i>
+                </div>
+                <div>
+                  <h4>Measurable Impact</h4>
+                  <p>Through collaborations, we've achieved 3x greater reach in our women's empowerment programs.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="impact-stats mt-5">
+        <div class="row text-center">
+          <div class="col-6 col-md-3 mb-4">
+            <h3 class="display-4 fw-bold text-primary">15+</h3>
+            <p>Corporate Partners</p>
+          </div>
+          <div class="col-6 col-md-3 mb-4">
+            <h3 class="display-4 fw-bold text-primary">$250K+</h3>
+            <p>Annual Partner Funding</p>
+          </div>
+          <div class="col-6 col-md-3 mb-4">
+            <h3 class="display-4 fw-bold text-primary">8</h3>
+            <p>Government Collaborations</p>
+          </div>
+          <div class="col-6 col-md-3 mb-4">
+            <h3 class="display-4 fw-bold text-primary">120%</h3>
+            <p>Program Growth</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Sponsorship Opportunities ======= -->
+  <section class="opportunities-section py-5">
+    <div class="container">
+      <h2 class="section-title text-center">Become a Partner</h2>
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body p-4">
+              <h4 class="mb-4">Sponsorship Tiers</h4>
+              <div class="table-responsive">
+                <table class="table">
+                  <thead class="table-primary">
+                    <tr>
+                      <th>Tier</th>
+                      <th>Investment</th>
+                      <th>Benefits</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>Bronze</td><td>$5,000/year</td><td>Logo placement, annual report mention</td></tr>
+                    <tr><td>Silver</td><td>$15,000/year</td><td>Program naming rights, featured stories</td></tr>
+                    <tr><td>Gold</td><td>$30,000+/year</td><td>Executive advisory role, media features</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="mt-4">
+                <h5>Custom Partnerships</h5>
+                <p>We also welcome in-kind donations, employee volunteer programs, and skills-based partnerships.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Inquiry Form -->
+        <div class="col-lg-6">
+          <div class="card h-100 border-0 shadow">
+            <div class="card-body p-4">
+              <%= render "partnership_inquiries/form", partnership_inquiry: PartnershipInquiry.new %>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>

@@ -1,0 +1,171 @@
+
+
+
+  <!-- ======= Page Hero ======= -->
+  <section class="page-hero-section d-flex align-items-center" style="background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('<%= asset_path("aa.jpg") %>') no-repeat center center; background-size: cover;">
+    <div class="container text-center text-white">
+      <h1 class="display-4 fw-bold">Get Involved</h1>
+      <p class="lead">Join our mission to empower women and homeless children</p>
+    </div>
+  </section>
+
+  <!-- ======= Engagement Pathways ======= -->
+  <section class="pathways-section py-5">
+    <div class="container">
+      <h2 class="section-title text-center mb-5">Ways to Engage</h2>
+      <div class="row g-4">
+        <!-- Cards (Volunteer, Internships, Partnerships) -->
+        <% [["Volunteer", "fas fa-hands-helping", "Explore Roles", "#volunteer", ["On-site opportunities", "Virtual volunteering", "Skill-based contributions"]],
+             ["Internships", "fas fa-user-graduate", "View Programs", "#internships", ["Academic credit available", "Professional mentorship", "Fieldwork opportunities"]],
+             ["Partnerships", "fas fa-handshake", "Partner With Us", "#partnerships", ["Corporate sponsorships", "NGO collaborations", "Community groups"]]].each do |title, icon, btn_text, anchor, items| %>
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body text-center p-4">
+                <div class="icon-box bg-primary bg-opacity-10 text-primary rounded-circle p-3 mb-3 mx-auto">
+                  <i class="<%= icon %> fa-2x"></i>
+                </div>
+                <h4><%= title %></h4>
+                <p><%= btn_text.include?("Roles") ? "Share your time and skills with our programs" : btn_text.include?("Programs") ? "Gain experience while making an impact" : "Align your organization with our mission" %></p>
+                <ul class="text-start ps-4 mb-4">
+                  <% items.each do |item| %>
+                    <li><%= item %></li>
+                  <% end %>
+                </ul>
+                <%= link_to btn_text, anchor, class: "btn btn-primary" %>
+              </div>
+            </div>
+          </div>
+        <% end %>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Volunteer Section ======= -->
+  <section id="volunteer" class="volunteer-section py-5 bg-light">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-4 mb-lg-0">
+          <h2 class="mb-4">Volunteer Opportunities</h2>
+          <div class="accordion" id="volunteerAccordion">
+            <% [["Education Volunteers", "fas fa-chalkboard-teacher", "collapseOne", true, "Tutor children in our shelters or teach digital skills to women.", ["Teaching experience preferred but not required", "Locations: Kampala, Cape Town, or remote"]],
+                ["Tech Support", "fas fa-laptop-code", "collapseTwo", false, "Help maintain our website, train staff on digital tools, or assist with IT infrastructure.", ["Basic tech skills", "Time: Flexible hours"]],
+                ["Field Volunteers", "fas fa-utensils", "collapseThree", false, "Assist with food distribution, shelter operations, or medical outreach programs.", ["Physical ability for fieldwork", "Commitment: Minimum 1 week"]]].each do |role, icon, id, show, desc, bullets| %>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button <%= 'collapsed' unless show %>" type="button" data-bs-toggle="collapse" data-bs-target="#<%= id %>">
+                    <i class="<%= icon %> me-2"></i> <%= role %>
+                  </button>
+                </h3>
+                <div id="<%= id %>" class="accordion-collapse collapse <%= 'show' if show %>" data-bs-parent="#volunteerAccordion">
+                  <div class="accordion-body">
+                    <p><%= desc %></p>
+                    <ul>
+                      <% bullets.each do |b| %>
+                        <li><strong><%= b.split(':').first %>:</strong> <%= b.split(':', 2).last.strip %></li>
+                      <% end %>
+                    </ul>
+                    <%= link_to "Apply Now", "#", class: "btn btn-sm btn-primary" %>
+                  </div>
+                </div>
+              </div>
+            <% end %>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="card border-0 shadow">
+            <%= image_tag "aa.jpg", class: "card-img-top", alt: "Volunteers in action" %>
+            <div class="card-body text-center">
+              <h5>Join Our Volunteer Community</h5>
+              <p>250+ volunteers across Uganda and South Africa</p>
+              <%= link_to "View All Opportunities", "#", class: "btn btn-primary" %>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Internship Section ======= -->
+  <section id="internships" class="internship-section py-5">
+    <div class="container">
+      <h2 class="section-title text-center mb-5">Internship Programs</h2>
+      <div class="row g-4">
+        <% [["Social Work Internship", "fas fa-graduation-cap", "3-6 month program", ["Fieldwork with children's programs", "Case study development", "Supervised by licensed social workers"]],
+            ["Tech for Good Internship", "fas fa-laptop-code", "Remote or on-site", ["Web development projects", "Digital skills training", "IT infrastructure support"]],
+            ["NGO Management Internship", "fas fa-chart-line", "For graduate students", ["Program development", "Grant writing experience", "Leadership training"]]].each do |title, icon, note, items| %>
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body">
+                <h4><i class="<%= icon %> text-primary me-2"></i> <%= title %></h4>
+                <p class="text-muted"><small><%= note %></small></p>
+                <ul>
+                  <% items.each do |item| %>
+                    <li><%= item %></li>
+                  <% end %>
+                </ul>
+              </div>
+              <div class="card-footer bg-transparent border-0">
+                <%= link_to "Apply Now", "#", class: "btn btn-outline-primary w-100" %>
+              </div>
+            </div>
+          </div>
+        <% end %>
+      </div>
+
+      <div class="text-center mt-5">
+        <%= link_to "View All Internships", "#", class: "btn btn-primary btn-lg" %>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Partnership Section ======= -->
+  <section id="partnerships" class="partnership-section py-5 bg-light">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-4 mb-lg-0">
+          <%= image_tag "aa.jpg", alt: "Partnership meeting", class: "img-fluid rounded" %>
+        </div>
+        <div class="col-lg-6">
+          <h2 class="mb-4">Organizational Partnerships</h2>
+          <p>We collaborate with corporations, NGOs, and community groups to maximize our impact.</p>
+          <div class="partnership-types mt-4">
+            <% [["Corporate Partnerships", "fas fa-building", "Employee volunteering, matched giving, and CSR initiatives"],
+                ["NGO Collaborations", "fas fa-globe-africa", "Joint programs and resource sharing"],
+                ["Community Groups", "fas fa-users", "Local outreach and awareness campaigns"]].each do |type, icon, desc| %>
+              <div class="d-flex mb-3">
+                <div class="me-3 text-primary">
+                  <i class="<%= icon %> fa-2x"></i>
+                </div>
+                <div>
+                  <h5><%= type %></h5>
+                  <p class="mb-0"><%= desc %></p>
+                </div>
+              </div>
+            <% end %>
+          </div>
+          <%= link_to "Contact Our Partnerships Team", page_contact_path, class: "btn btn-primary mt-4" %>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Call to Action ======= -->
+  <section class="cta-section py-5 bg-primary text-white">
+    <div class="container text-center">
+      <h2 class="mb-4">Ready to Make a Difference?</h2>
+      <p class="lead mb-5">Join our community of changemakers today</p>
+      <div class="d-flex justify-content-center flex-wrap">
+        <%= link_to "Volunteer", "#volunteer", class: "btn btn-light btn-lg mx-2 mb-2" %>
+        <%= link_to "Apply to Intern", "#internships", class: "btn btn-outline-light btn-lg mx-2 mb-2" %>
+        <%= link_to "Donate", page_donate_path, class: "btn btn-outline-light btn-lg mx-2 mb-2" %>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Footer Placeholder ======= -->
+  <footer class="footer bg-dark text-white py-5">
+    <div class="container">
+      <!-- Your shared footer content goes here -->
+    </div>
+  </footer>
+
